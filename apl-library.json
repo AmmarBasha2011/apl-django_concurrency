@@ -1,0 +1,20 @@
+{
+  "name": "django_concurrency",
+  "package": "django-concurrency",
+  "version": "1.0.0",
+  "title": "مكتبة django_concurrency — مكتبة concurrency للغة APL للغة APL",
+  "description": "مكتبة concurrency للغة APL. كلمات عربية للغة APL تلف حزمة concurrency.",
+  "entry": "django_concurrency_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-concurrency"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_concurrency"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_concurrency"
+}
