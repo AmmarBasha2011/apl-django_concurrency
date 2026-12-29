@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة django_concurrency للغة APL
 
 مكتبة concurrency للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `concurrency`.
